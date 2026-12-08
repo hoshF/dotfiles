@@ -72,3 +72,10 @@ opt/gw-root/
 .config/Caido/
 .config/ffuf/
 .config/go/
+
+# AI tool local state
+.codex/
+.playwright-mcp/
+
+# Sioyek runtime data
+.local/share/sioyek/
