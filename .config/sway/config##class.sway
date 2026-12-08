@@ -27,12 +27,13 @@ output * bg ~/Pictures/peace.jpg fill
 
 output eDP-2 {
     mode 2560x1600@240Hz
-    pos 0 0
+    pos 2560 0
     scale 1.5
 }
 
 output DP-6 {
     mode 2560x1440@180Hz
+    pos 0 0
     scale 1.0
 }
 
@@ -62,11 +63,15 @@ input "1133:16505:Logitech_G_Pro" {
 exec fcitx5
 exec mako
 exec swayidle -w \
-         timeout 600 'swaylock -f -c 303446' \
-         timeout 900 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
+         timeout 1800 'swaylock -f -c 303446' \
+         timeout 2700 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
          before-sleep 'swaylock -f -c 303446'
 
 # Input
+input type:keyboard {
+    xkb_options caps:swapescape
+}
+
 input "2:7:SynPS/2_Synaptics_TouchPad" {
     tap enabled
     natural_scroll enabled

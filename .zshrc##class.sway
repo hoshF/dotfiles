@@ -85,6 +85,8 @@ alias tm='tmux'
 alias ll='ls -alF'
 alias jl='journalctl'
 alias ctl='systemctl'
+alias win='sudo systemctl reboot --boot-loader-entry=auto-windows'
+alias winboot='sudo bootctl set-oneshot auto-windows'
 alias vpn="sudo openvpn ~/Cyber/us.ovpn"
 alias vi='nvim'
 alias vim='nvim'
