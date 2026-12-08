@@ -14,8 +14,8 @@ wrap = "yes"
 imv = [
     { run = 'imv %s', block = true, desc = "Image Viewer" },
 ]
-sioyek = [
-    { run = 'sioyek %s', block = true, desc = "PDF Reader" },
+zathura = [
+    { run = 'zathura %s', block = true, desc = "PDF Reader" },
 ]
 epr = [
     { run = 'epr %s', block = true, desc = "EPUB Reader" },
@@ -37,7 +37,7 @@ prepend_rules = [
     { url = ".*{zsh*,env,config}", use = "edit" },
     { url = "*.{jpg,png,jpeg,gif,svg,bmp}", use = "imv" },
     { url = "*.{mp3,mp4,flac,mkv,avi,wav}", use = "play" },
-    { url = "*.{pdf}", use = "sioyek" },
+    { url = "*.{pdf}", use = "zathura" },
     { url = "*.{epub}", use = "epr" },
     { url = "*.{ods,xlsx,csv,docx}", use = "open" },
 ]
